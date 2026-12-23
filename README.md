@@ -63,6 +63,7 @@ Starting DSA practice for 2024 for better grasp and revision of concepts. Repo h
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/OpenSourcePundit/LeetCode_DSA/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/OpenSourcePundit/LeetCode_DSA/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/OpenSourcePundit/LeetCode_DSA/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/OpenSourcePundit/LeetCode_DSA/tree/master/0062-unique-paths) |
